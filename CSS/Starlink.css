@@ -1,0 +1,16 @@
+body{
+    margin-bottom: 500%;
+}
+h1{
+color: aliceblue;
+font-weight: 1000;
+}
+p{
+    color: aliceblue;
+    font-weight: 700;
+    border: 5px;
+}
+div{
+    background-color: rgb(39, 39, 197);
+    margin-top: 100%;
+}

@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="ddd_files/style.css">
+    <link rel="stylesheet" href="ddd_files/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer">
+</head>
+<body>
+    <div class="intro">
+EUPHINE SNYDER
+<ul>
+<li>Home</li>
+<li>About</li>
+<li>Projects</li>
+<li>Contact</li>
+</ul>
+    </div>
+
+<div class="container">
+    <div class="containa">
+    <h>Hello I'm,<br>SNYDER</h><br>
+    <p>
+        <b>Software Developer</b>
+    </p>
+    <div class="button">
+    <button class="one">Let's talk</button>
+    <button class="two">My Resume</button></div>
+</div>
+<div class="containb">
+    <img src="ddd_files/g1.jpeg">
+</div>
+
+</div>
+<div class="nav">
+<li>HTMLS</li>
+<li>CSS</li>
+<li>Javascript</li>
+<li>Node.js</li>
+<li>React</li>
+<li>Git</li>
+<li>GitHub</li>
+<li>Express</li>
+</div>
+
+<div class="footer">
+<div class="skills">
+Website Developement<br>
+<li></li>
+App System Developement<br>
+<li></li><div>
+</div>
+Website Hosting
+</div>
+
+<div class="handles">Check out my<i class="fa-solid fa-hand-back-point-down"></i><br><br>
+<i class="fa-brands fa-square-instagram">insta</i><br><br>
+<i class="fa-brands fa-linkedin"></i>link<br><br>
+<i class="fa-brands fa-tiktok">tt</i>
+</div>
+
+
+
+</div>
+<!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+
+</body></html>
